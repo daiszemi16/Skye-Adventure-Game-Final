@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="description" content="Skye Adventure - a Flappy Bird game. Press SPACE to flap." />
+    <meta name="theme-color" content="#000000" />
+    <title>Skye Adventure</title>
+    <link rel="icon" type="image/png" href="./src/icon.png" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main id="game-container">
+      <canvas id="game" width="288" height="512" aria-label="Skye Adventure game"></canvas>
+    </main>
+        <button id="help-btn" aria-label="Game mechanics">?</button>
+    <div id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <div class="help-card">
+        <h2 id="help-title">How to Play</h2>
+        <ul>
+          <li>Tap, click or press <b>SPACE</b> to flap.</li>
+          <li>Pick your bird with the <b>◀ ▶</b> arrows on the start screen.</li>
+          <li>Fly through the pipes: <b>+1 score</b> each.</li>
+          <li>Grab the coins for your coin count.</li>
+          <li>The sky changes at <b>21</b>, <b>31</b> and <b>51</b> points.</li>
+          <li>Crashed? Hit <b>Retry</b> (or ESC) to try again.</li>
+        </ul>
+        <button id="help-close">Got it!</button>
+      </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+    <script>
+      // If the game did not start, the file was probably opened directly (file://) instead of through a server.
+      setTimeout(function () {
+        if (document.body.dataset.ready) return;
+        var d = document.createElement('div');
+        d.style.cssText = 'position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font:16px/1.5 system-ui,sans-serif;color:#fff;background:#000';
+        d.innerHTML = '<div>Open this page through a server:<br>use the <b>Show Preview</b> button (Live Preview extension),<br>or run <code>npm install</code> + <code>npm run dev</code><br>and open <b>http://localhost:5173</b></div>';
+        document.body.appendChild(d);
+      }, 3000);
+    </script>
+  </body>
+</html>
