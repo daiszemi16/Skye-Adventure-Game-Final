@@ -15,7 +15,7 @@ Fly through the gaps between the pipes to score points. Timing is everything: fl
 - Each pipe you pass gives **+1 score**.
 - Grab the **coins** to build up your coin count.
 - Choose your bird with the **◀ ▶** arrows on the start screen.
-- The sky changes at **21**, **31** and **51** points.
+- The sky changes at **11**, **21** and **31** points.
 
 ![screen record](gaming.gif)
 
