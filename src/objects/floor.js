@@ -7,7 +7,7 @@ export class Floor extends Sprite {
   constructor(index, ...groups) {
     super();
     this._layer = Layer.FLOOR;
-    this.image = assets.getSprite('floor');
+    this.image = assets.getSprite('floor_day');
     this.rect = getRect(this.image, {
       bottomleft: [configs.SCREEN_WIDTH * index, configs.SCREEN_HEIGHT],
     });

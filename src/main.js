@@ -222,12 +222,15 @@ async function startGame(canvas) {
         const newBg = getBgName(score.value);
         if (newBg !== currentBg) {
           currentBg = newBg;
-          for (const s of sprites.sprites()) {
-            if (s instanceof Background) {
-              s.image = assets.getSprite(newBg);
-            }
-            if (s instanceof Column) {
-              s.setTheme(newBg); // pipes change together with the background
+              for (const s of sprites.sprites()) {
+                  if (s instanceof Background) {
+                    s.image = assets.getSprite(newBg);
+                  }
+                  if (s instanceof Floor) {
+                    s.image = assets.getSprite('floor_' + newBg.replace('_background', '')); // ground matches the sky
+                  }
+                  if (s instanceof Column) {
+                    s.setTheme(newBg); // pipes change together with the background
             }
           }
         }
