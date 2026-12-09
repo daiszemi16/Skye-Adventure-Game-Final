@@ -1,78 +1,63 @@
-# Flappy Bird Game
+# Skye Adventure
 
 ![version](https://img.shields.io/badge/version-1.0.2-blue)
 
-This project contains a Flappy Bird game developed using the Python programming language and the Pygame game development library. In this project, reflecting the classic and entertaining game mechanics, players control a bird and navigate it through obstacles to see how long they can survive.
+Skye Adventure is a Flappy Bird-style arcade game. Guide your bird through the pipes, collect coins, and see how far you can fly. It is playable in the browser (Vite + Canvas) and also ships with the original Python/Pygame version.
 
-## Play now, right now! :grinning:
+## Play now :grinning:
 
-[https://mehmetemineker.github.io/flappy-bird/](https://mehmetemineker.github.io/flappy-bird/)
+[https://skye-adventure-game-very-final.vercel.app](https://skye-adventure-game-very-final.vercel.app)
 
 ## Gameplay
 
-The player's objective is to control the bird, maneuvering it through pipes and earning the highest score possible. Players can make the bird flap upwards by pressing the spacebar on the keyboard. However, precise timing is essential to prevent the bird from falling too quickly. If the bird collides with pipes or the ground, the game ends.
+Fly through the gaps between the pipes to score points. Timing is everything: flap too early or too late and you crash into a pipe or the ground, and the game ends.
+
+- Each pipe you pass gives **+1 score**.
+- Grab the **coins** to build up your coin count.
+- Choose your bird with the **◀ ▶** arrows on the start screen.
+- The sky changes at **21**, **31** and **51** points.
 
 ![screen record](gaming.gif)
 
-## How to Play
+## Controls
 
-1. Clone the project files to this repository.
-2. Ensure that you have Python 3 and the Pygame library installed on your computer.
-3. Navigate to the project directory in your terminal.
-4. Start the game by using the command `python3 main.py`.
-5. Use the spacebar key on the keyboard to control the bird's upward movement.
-6. If the player collides, they can restart the game by pressing the ESC key.
+| Action | Keyboard | Touch / Mouse |
+| --- | --- | --- |
+| Flap | `Space` | Tap / click |
+| Restart after game over | `Esc` | Tap **Retry** |
 
-## Live Preview (VS Code) & Web Build
+## Run it locally
 
-The game also ships as a web build (Vite + Canvas, same sprites/audio/physics) so you can see UI changes instantly while editing and deploy to Vercel.
-
-### Run locally with hot reload
+### Web version
 
 ```bash
 npm install
 npm run dev        # http://localhost:5173
 ```
 
-Edit anything in `src/` (game code, `style.css`) and the preview updates immediately, with no manual refresh.
-
-**See it inside VS Code**
-
-1. Open the folder in VS Code. The **Dev Server (live preview)** task starts automatically (allow automatic tasks when prompted), or run it via `Terminal > Run Task`.
-2. Press `Ctrl/Cmd+Shift+P`, run **Simple Browser: Show**, and enter `http://localhost:5173`. Drag the tab to the side to get a live preview next to your code.
-3. Alternatively press `F5` and pick **Live Preview in Chrome / Edge** to launch the preview with debugging attached.
-
-### Scripts
+Edit anything in `src/` (game code, `style.css`) and the preview updates instantly.
 
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Dev server with hot reload (port 5173) |
 | `npm run build` | Production build into `dist/` |
 | `npm run preview` | Serve the production build locally (port 4173) |
-| `npm run play:python` | Run the original Pygame version |
+| `npm run play:python` | Run the Pygame version |
 
-### Deploy to Vercel
+### Python (Pygame) version
 
-Push the repo to GitHub and import it at [vercel.com/new](https://vercel.com/new), or run `npx vercel`. `vercel.json` already sets the Vite framework preset, build command (`npm run build`) and output directory (`dist`), so no extra settings are needed.
+1. Install Python 3 and the dependencies: `pip install -r requirements.txt`
+2. Start the game: `python3 main.py`
+3. Press `Space` to flap, and `Esc` to restart after a crash.
 
-### Web controls
+## Deploy to Vercel
 
-`Space` flaps, `Esc` restarts after game over. On touch devices, tap to flap and tap after game over to restart.
+Push the repo to GitHub and import it at [vercel.com/new](https://vercel.com/new), or run `npx vercel`. The `vercel.json` file already sets the Vite preset, the build command (`npm run build`) and the output directory (`dist`). Leave the Root Directory blank, since `index.html` sits at the top level of the repo.
 
-## Why This Project?
+## Contributing
 
-- A great opportunity to enhance your fundamental Python programming skills.
-- An engaging and interactive way to dive into game programming.
-- A chance to practice game mechanics and using the Pygame library.
-
-## Contributions and Development
-
-If you're interested in contributing to this project, feel free to open a pull request. We welcome suggestions for adding new features, fixing bugs, or improving the overall experience.
+Suggestions, bug fixes and new features are welcome. Feel free to open a pull request.
 
 ## License
 
-This project is licensed under the Apache License 2.0. For more information, please refer to the `LICENSE` file.
-
----
-
-Challenge yourself to beat your own high score in Flappy Bird and enjoy the fun of this game! If you have any questions or feedback, don't hesitate to reach out.
+Licensed under the Apache License 2.0. See the `LICENSE` file for details.
