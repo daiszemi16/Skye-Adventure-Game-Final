@@ -24,7 +24,7 @@ Fly through the gaps between the pipes to score points. Timing is everything: fl
 | Action | Keyboard | Touch / Mouse |
 | --- | --- | --- |
 | Flap | `Space` | Tap / click |
-| Restart after game over | `Esc` | Tap **Retry** |
+| Restart after game over | `Esc` | Click **Retry** |
 
 ## Run it locally
 
